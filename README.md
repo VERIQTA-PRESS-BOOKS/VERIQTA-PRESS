@@ -4,19 +4,19 @@
 
 <table width="100%">
 <tr>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1431-0.jpg" alt="How DNS, NGINX, Load Balancers and Firewalls Work Together" title="How DNS, NGINX, Load Balancers and Firewalls Work Together" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="29.%20Engineering%20Portfolio%20%26%20Home%20Labs/How%20DNS%2C%20NGINX%2C%20Load%20Balancers%20and%20Firewalls%20Work%20Together.pdf"><img src="assets/pdf-covers/dec03-1431-0.jpg" alt="How DNS, NGINX, Load Balancers and Firewalls Work Together" title="How DNS, NGINX, Load Balancers and Firewalls Work Together" width="100%" /></a></td>
 <td align="center" valign="top" width="33%"><a href="08.%20Infrastructure%20as%20Code/15%20Terraform%20Projects%20From%20Beginner%20to%20Advanced.pdf"><img src="assets/pdf-covers/dec03-1431-1.jpg" alt="15 Terraform Projects From Beginner to Advanced" title="15 Terraform Projects From Beginner to Advanced" width="100%" /></a></td>
 <td align="center" valign="top" width="33%"><a href="02.%20Networking/NGINX%20in%20Production.pdf"><img src="assets/pdf-covers/dec03-1431-2.jpg" alt="NGINX in Production" title="NGINX in Production" width="100%" /></a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="27.%20Career%2C%20Interviews%20%26%20Certifications/40%20AWS%20Interview%20Questions%20You%20Must%20Answer%20With%20Commands.pdf"><img src="assets/pdf-covers/dec03-1431-3.jpg" alt="40 AWS Interview Questions You Must Answer With Commands" title="40 AWS Interview Questions You Must Answer With Commands" width="100%" /></a></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1431-4.jpg" alt="Kubernetes Incident Response: The First 15 Minutes" title="Kubernetes Incident Response: The First 15 Minutes" width="100%" /><br /><strong>PDF not available</strong></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1431-5.jpg" alt="Build a Linux Home Lab: 12 Projects on One Machine" title="Build a Linux Home Lab: 12 Projects on One Machine" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="06.%20Kubernetes/Kubernetes%20Incident%20Response%20The%20First%2015%20Minutes.pdf"><img src="assets/pdf-covers/dec03-1431-4.jpg" alt="Kubernetes Incident Response: The First 15 Minutes" title="Kubernetes Incident Response: The First 15 Minutes" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="29.%20Engineering%20Portfolio%20%26%20Home%20Labs/Build%20a%20Linux%20Home%20Lab%2012%20Projects%20on%20One%20Machine.pdf"><img src="assets/pdf-covers/dec03-1431-5.jpg" alt="Build a Linux Home Lab: 12 Projects on One Machine" title="Build a Linux Home Lab: 12 Projects on One Machine" width="100%" /></a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="05.%20Docker%20%26%20Containers/15%20Docker%20Projects%20That%20Teach%20You%20More%20Than%20Tutorials.pdf"><img src="assets/pdf-covers/dec03-1430-0.jpg" alt="15 Docker Projects That Teach You More Than Tutorials" title="15 Docker Projects That Teach You More Than Tutorials" width="100%" /></a></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1430-1.jpg" alt="The DevOps Engineering Roadmap 2027" title="The DevOps Engineering Roadmap 2027" width="100%" /><br /><strong>PDF not available</strong></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1430-2.jpg" alt="Automate DevOps With Python and AI: 20 Real Workflows" title="Automate DevOps With Python and AI: 20 Real Workflows" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="29.%20Engineering%20Portfolio%20%26%20Home%20Labs/The%20DevOps%20Engineering%20Roadmap%202027.pdf"><img src="assets/pdf-covers/dec03-1430-1.jpg" alt="The DevOps Engineering Roadmap 2027" title="The DevOps Engineering Roadmap 2027" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="29.%20Engineering%20Portfolio%20%26%20Home%20Labs/Automate%20DevOps%20With%20Python%20and%20AI%2020%20Real%20Workflows..pdf"><img src="assets/pdf-covers/dec03-1430-2.jpg" alt="Automate DevOps With Python and AI: 20 Real Workflows" title="Automate DevOps With Python and AI: 20 Real Workflows" width="100%" /></a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="06.%20Kubernetes/Kubernetes%20Beginner%20Handbook.pdf"><img src="assets/pdf-covers/dec03-1430-3.jpg" alt="Kubernetes Beginner Handbook" title="Kubernetes Beginner Handbook" width="100%" /></a></td>
@@ -29,9 +29,9 @@
 <td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1430-8.jpg" alt="NGINX Crash Course: From Install to Production Traffic" title="NGINX Crash Course: From Install to Production Traffic" width="100%" /><br /><strong>PDF not available</strong></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1429-0.jpg" alt="Jenkins From Zero: Pipelines That Actually Ship" title="Jenkins From Zero: Pipelines That Actually Ship" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="07.%20CI-CD%20%26%20GitOps/Jenkins%20From%20Zero%20Pipelines%20That%20Actually%20Ship.pdf"><img src="assets/pdf-covers/dec03-1429-0.jpg" alt="Jenkins From Zero: Pipelines That Actually Ship" title="Jenkins From Zero: Pipelines That Actually Ship" width="100%" /></a></td>
 <td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1429-1.jpg" alt="Python Automation Field Guide: Scripts for Real DevOps Work" title="Python Automation Field Guide: Scripts for Real DevOps Work" width="100%" /><br /><strong>PDF not available</strong></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1429-2.jpg" alt="Linux Foundations: The Complete Beginner’s Handbook" title="Linux Foundations: The Complete Beginner’s Handbook" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="00.%20Linux/Linux%20Foundations%20The%20Complete%20Beginner%27s%20Handbook.pdf"><img src="assets/pdf-covers/dec03-1429-2.jpg" alt="Linux Foundations: The Complete Beginner’s Handbook" title="Linux Foundations: The Complete Beginner’s Handbook" width="100%" /></a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1429-3.jpg" alt="The Networking Field Guide: Protocols, Ports and Troubleshooting" title="The Networking Field Guide: Protocols, Ports and Troubleshooting" width="100%" /><br /><strong>PDF not available</strong></td>

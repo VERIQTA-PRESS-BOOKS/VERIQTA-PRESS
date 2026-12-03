@@ -25,12 +25,12 @@
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="02.%20Networking/The%20Network%20Engineer%27s%20Companion%20Packets%2C%20Ports%20and%20Production.pdf"><img src="assets/pdf-covers/dec03-1430-6.jpg" alt="The Network Engineer’s Companion: Packets, Ports and Production" title="The Network Engineer’s Companion: Packets, Ports and Production" width="100%" /></a></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1430-7.jpg" alt="Understanding Security Logs: A Practical Guide for Junior DevOps Engineers" title="Understanding Security Logs: A Practical Guide for Junior DevOps Engineers" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="29.%20Engineering%20Portfolio%20%26%20Home%20Labs/understanding%20security%20logs%20JUNIOR%20DevOps%20Engineer.pdf"><img src="assets/pdf-covers/dec03-1430-7.jpg" alt="Understanding Security Logs: A Practical Guide for Junior DevOps Engineers" title="Understanding Security Logs: A Practical Guide for Junior DevOps Engineers" width="100%" /></a></td>
 <td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1430-8.jpg" alt="NGINX Crash Course: From Install to Production Traffic" title="NGINX Crash Course: From Install to Production Traffic" width="100%" /><br /><strong>PDF not available</strong></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="07.%20CI-CD%20%26%20GitOps/Jenkins%20From%20Zero%20Pipelines%20That%20Actually%20Ship.pdf"><img src="assets/pdf-covers/dec03-1429-0.jpg" alt="Jenkins From Zero: Pipelines That Actually Ship" title="Jenkins From Zero: Pipelines That Actually Ship" width="100%" /></a></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec03-1429-1.jpg" alt="Python Automation Field Guide: Scripts for Real DevOps Work" title="Python Automation Field Guide: Scripts for Real DevOps Work" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="01.%20Programming%20%26%20Development/Python%20Automation%20Field%20Guide%20Scripts%20for%20Real%20DevOps%20Work.pdf"><img src="assets/pdf-covers/dec03-1429-1.jpg" alt="Python Automation Field Guide: Scripts for Real DevOps Work" title="Python Automation Field Guide: Scripts for Real DevOps Work" width="100%" /></a></td>
 <td align="center" valign="top" width="33%"><a href="00.%20Linux/Linux%20Foundations%20The%20Complete%20Beginner%27s%20Handbook.pdf"><img src="assets/pdf-covers/dec03-1429-2.jpg" alt="Linux Foundations: The Complete Beginner’s Handbook" title="Linux Foundations: The Complete Beginner’s Handbook" width="100%" /></a></td>
 </tr>
 <tr>

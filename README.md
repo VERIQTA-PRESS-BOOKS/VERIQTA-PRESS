@@ -10,7 +10,7 @@
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="28.%20Hands-On%20Projects/Build%20a%20Cloud%20App%20With%20Claude%20Code%2C%20GitHub%20Actions%2C%20Docker%20%26%20AWS.pdf"><img src="assets/pdf-covers/dec06-1460-0.jpg" alt="Build a Cloud App With Claude Code, GitHub Actions, Docker &amp; AWS" title="Build a Cloud App With Claude Code, GitHub Actions, Docker &amp; AWS" width="100%" /></a></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec06-1460-1.jpg" alt="The Linux Debugging Tools Handbook" title="The Linux Debugging Tools Handbook" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="00.%20Linux/The%20Linux%20Debugging%20Tools%20Handbook.pdf"><img src="assets/pdf-covers/dec06-1460-1.jpg" alt="The Linux Debugging Tools Handbook" title="The Linux Debugging Tools Handbook" width="100%" /></a></td>
 <td align="center" valign="top" width="33%"><a href="06.%20Kubernetes/KUBERNETES%20Field%20Notes.pdf"><img src="assets/pdf-covers/dec06-1460-2.jpg" alt="Kubernetes Field Notes: How the Whole System Fits Together" title="Kubernetes Field Notes: How the Whole System Fits Together" width="100%" /></a></td>
 </tr>
 <tr>

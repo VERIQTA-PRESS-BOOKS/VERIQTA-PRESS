@@ -4,18 +4,18 @@
 
 <table width="100%">
 <tr>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec06-1461-0.jpg" alt="Python Automation for Absolute Beginners" title="Python Automation for Absolute Beginners" width="100%" /><br /><strong>PDF not available</strong></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec06-1461-1.jpg" alt="Bash Scripting: From Zero to Automation" title="Bash Scripting: From Zero to Automation" width="100%" /><br /><strong>PDF not available</strong></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec06-1461-2.jpg" alt="20 Infrastructure Diagrams Every DevOps Engineer Should Understand" title="20 Infrastructure Diagrams Every DevOps Engineer Should Understand" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="01.%20Programming%20%26%20Development/Python%20Automation%20for%20Absolute%20Beginners.pdf"><img src="assets/pdf-covers/dec06-1461-0.jpg" alt="Python Automation for Absolute Beginners" title="Python Automation for Absolute Beginners" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="03.%20Shell%20Scripting/Bash%20Scripting%20From%20Zero%20to%20Automation.pdf"><img src="assets/pdf-covers/dec06-1461-1.jpg" alt="Bash Scripting: From Zero to Automation" title="Bash Scripting: From Zero to Automation" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="23.%20System%20Architecture%20%26%20Design/20%20Infrastructure%20Diagrams%20Every%20DevOps%20Engineer%20Should%20Understand.pdf"><img src="assets/pdf-covers/dec06-1461-2.jpg" alt="20 Infrastructure Diagrams Every DevOps Engineer Should Understand" title="20 Infrastructure Diagrams Every DevOps Engineer Should Understand" width="100%" /></a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec06-1460-0.jpg" alt="Build a Cloud App With Claude Code, GitHub Actions, Docker &amp; AWS" title="Build a Cloud App With Claude Code, GitHub Actions, Docker &amp; AWS" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="28.%20Hands-On%20Projects/Build%20a%20Cloud%20App%20With%20Claude%20Code%2C%20GitHub%20Actions%2C%20Docker%20%26%20AWS.pdf"><img src="assets/pdf-covers/dec06-1460-0.jpg" alt="Build a Cloud App With Claude Code, GitHub Actions, Docker &amp; AWS" title="Build a Cloud App With Claude Code, GitHub Actions, Docker &amp; AWS" width="100%" /></a></td>
 <td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec06-1460-1.jpg" alt="The Linux Debugging Tools Handbook" title="The Linux Debugging Tools Handbook" width="100%" /><br /><strong>PDF not available</strong></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec06-1460-2.jpg" alt="Kubernetes Field Notes: How the Whole System Fits Together" title="Kubernetes Field Notes: How the Whole System Fits Together" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="06.%20Kubernetes/KUBERNETES%20Field%20Notes.pdf"><img src="assets/pdf-covers/dec06-1460-2.jpg" alt="Kubernetes Field Notes: How the Whole System Fits Together" title="Kubernetes Field Notes: How the Whole System Fits Together" width="100%" /></a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><a href="08.%20Infrastructure%20as%20Code/ANSIBLE%20CRASH%20COURSE.pdf"><img src="assets/pdf-covers/dec06-1460-3.jpg" alt="ANSIBLE CRASH COURSE" title="ANSIBLE CRASH COURSE" width="100%" /></a></td>
-<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec06-1460-4.jpg" alt="50 DevOps Interview Scenarios to Prepare for in 2027" title="50 DevOps Interview Scenarios to Prepare for in 2027" width="100%" /><br /><strong>PDF not available</strong></td>
+<td align="center" valign="top" width="33%"><a href="27.%20Career%2C%20Interviews%20%26%20Certifications/50%20DevOps%20Interview%20Scenarios%20to%20Prepare%20for%20in%202027.pdf"><img src="assets/pdf-covers/dec06-1460-4.jpg" alt="50 DevOps Interview Scenarios to Prepare for in 2027" title="50 DevOps Interview Scenarios to Prepare for in 2027" width="100%" /></a></td>
 <td align="center" valign="top" width="33%"><a href="29.%20Engineering%20Portfolio%20%26%20Home%20Labs/How%20DNS%2C%20NGINX%2C%20Load%20Balancers%20and%20Firewalls%20Work%20Together.pdf"><img src="assets/pdf-covers/dec03-1431-0.jpg" alt="How DNS, NGINX, Load Balancers and Firewalls Work Together" title="How DNS, NGINX, Load Balancers and Firewalls Work Together" width="100%" /></a></td>
 </tr>
 <tr>

@@ -4,6 +4,51 @@
 
 <table width="100%">
 <tr>
+<td align="center" valign="top" width="33%"><a href="27.%20Career%2C%20Interviews%20%26%20Certifications/DevOps%20Interview%20Preparation%20Kit.pdf"><img src="assets/pdf-covers/dec16-1651-0.jpg" alt="DevOps Interview Preparation Kit" title="DevOps Interview Preparation Kit" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="00.%20Linux/Linux%20Zero%20to%20Production..pdf"><img src="assets/pdf-covers/dec16-1651-1.jpg" alt="Linux Zero to Production." title="Linux Zero to Production." width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="04.%20DevOps/DevOps%20Projects%20for%20Beginners.pdf"><img src="assets/pdf-covers/dec16-1651-2.jpg" alt="DevOps Projects for Beginners" title="DevOps Projects for Beginners" width="100%" /></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="07.%20CI-CD%20%26%20GitOps/CICD%20QUESTIONS%20AND%20ANSWERS.pdf"><img src="assets/pdf-covers/dec16-1651-3.jpg" alt="CICD QUESTIONS AND ANSWERS" title="CICD QUESTIONS AND ANSWERS" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="04.%20DevOps/THE%20DEVOPS%20BLUEPRINT.pdf"><img src="assets/pdf-covers/dec16-1651-4.jpg" alt="THE DEVOPS BLUEPRINT" title="THE DEVOPS BLUEPRINT" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="06.%20Kubernetes/KUBERNETES%20ZERO%20TO%20PRODUCTION.pdf"><img src="assets/pdf-covers/dec16-1651-5.jpg" alt="KUBERNETES ZERO TO PRODUCTION" title="KUBERNETES ZERO TO PRODUCTION" width="100%" /></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="06.%20Kubernetes/ARGO%20CD%20FOR%20BEGINNERS.pdf"><img src="assets/pdf-covers/dec16-1651-6.jpg" alt="ARGO CD FOR BEGINNERS" title="ARGO CD FOR BEGINNERS" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="05.%20Docker%20%26%20Containers/20%20DOCKER%20COMPOSE%20FILES.pdf"><img src="assets/pdf-covers/dec16-1651-7.jpg" alt="20 DOCKER COMPOSE FILES" title="20 DOCKER COMPOSE FILES" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="06.%20Kubernetes/15%20KUBERNETES%20PRODUCTION%20ISSUES%20AND%20HOW%20TO%20FIX%20THEM.pdf"><img src="assets/pdf-covers/dec16-1651-8.jpg" alt="15 KUBERNETES PRODUCTION ISSUES AND HOW TO FIX THEM" title="15 KUBERNETES PRODUCTION ISSUES AND HOW TO FIX THEM" width="100%" /></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="12.%20Infrastructure%20Engineering/KAFKA%20IN%20PRODUCTION.pdf"><img src="assets/pdf-covers/dec16-1650-0.jpg" alt="KAFKA IN PRODUCTION" title="KAFKA IN PRODUCTION" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="00.%20Linux/LINUX%20COMMANDS%20YOU%20WILL%20USE%20EVERYDAY.pdf"><img src="assets/pdf-covers/dec16-1650-1.jpg" alt="LINUX COMMANDS YOU WILL USE EVERYDAY" title="LINUX COMMANDS YOU WILL USE EVERYDAY" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="04.%20DevOps/100%20DEVOPS%20INTERVIEW%20QUESTIONS%20AND%20ANSWERS.pdf"><img src="assets/pdf-covers/dec16-1650-2.jpg" alt="100 DEVOPS INTERVIEW QUESTIONS AND ANSWERS" title="100 DEVOPS INTERVIEW QUESTIONS AND ANSWERS" width="100%" /></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="07.%20CI-CD%20%26%20GitOps/20%20JENKINS%20ERRORS%20AND%20HOW%20TO%20FIX%20THEM.pdf"><img src="assets/pdf-covers/dec16-1650-3.jpg" alt="20 JENKINS ERRORS AND HOW TO FIX THEM" title="20 JENKINS ERRORS AND HOW TO FIX THEM" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="10.%20Azure%20%26%20Google%20Cloud/CLOUD%20COMPUTING%20CRASH%20COURSE.pdf"><img src="assets/pdf-covers/dec16-1650-4.jpg" alt="CLOUD COMPUTING CRASH COURSE" title="CLOUD COMPUTING CRASH COURSE" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="04.%20DevOps/15%20DEVOPS%20PROJECTS%20YOU%20CAN%20BUILD%20ON%20YOUR%20LAPTOP.pdf"><img src="assets/pdf-covers/dec16-1650-5.jpg" alt="15 DEVOPS PROJECTS YOU CAN BUILD ON YOUR LAPTOP" title="15 DEVOPS PROJECTS YOU CAN BUILD ON YOUR LAPTOP" width="100%" /></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="04.%20DevOps/THE%20COMPLETE%20DEVOPS%20CHEAT%20SHEET.pdf"><img src="assets/pdf-covers/dec16-1650-6.jpg" alt="THE COMPLETE DEVOPS CHEAT SHEET" title="THE COMPLETE DEVOPS CHEAT SHEET" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="05.%20Docker%20%26%20Containers/DOCKER%20INTERVIEW%20QUESTIONS%20AND%20ANSWERS.pdf"><img src="assets/pdf-covers/dec16-1650-7.jpg" alt="DOCKER INTERVIEW QUESTIONS AND ANSWERS" title="DOCKER INTERVIEW QUESTIONS AND ANSWERS" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="06.%20Kubernetes/15%20KUBERNETES%20PROJECTS%20FOR%20YOUR%20PORTFOLIO.pdf"><img src="assets/pdf-covers/dec16-1650-8.jpg" alt="15 KUBERNETES PROJECTS FOR YOUR PORTFOLIO" title="15 KUBERNETES PROJECTS FOR YOUR PORTFOLIO" width="100%" /></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="16.%20Troubleshooting/20%20DevOps%20Troubleshooting%20Challenges%20With%20Solutions.pdf"><img src="assets/pdf-covers/dec16-1649-0.jpg" alt="20 DevOps Troubleshooting Challenges With Solutions" title="20 DevOps Troubleshooting Challenges With Solutions" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="29.%20Engineering%20Portfolio%20%26%20Home%20Labs/Build%20Your%20First%20Monitoring%20Stack%20With%20Prometheus%20and%20Grafana.pdf"><img src="assets/pdf-covers/dec16-1649-1.jpg" alt="Build Your First Monitoring Stack With Prometheus and Grafana" title="Build Your First Monitoring Stack With Prometheus and Grafana" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><img src="assets/pdf-covers/dec16-1649-2.jpg" alt="Cloud Security from Zero" title="Cloud Security from Zero" width="100%" /><br /><strong>PDF not available</strong></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="02.%20Networking/20%20Networking%20Commands%20With%20Practical%20Examples.pdf"><img src="assets/pdf-covers/dec16-1649-3.jpg" alt="20 Networking Commands With Practical Examples" title="20 Networking Commands With Practical Examples" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="09.%20AWS/AWS%20From%20Zero%20to%20Your%20First%20Deployment.pdf"><img src="assets/pdf-covers/dec16-1649-4.jpg" alt="AWS From Zero to Your First Deployment" title="AWS From Zero to Your First Deployment" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="06.%20Kubernetes/40%20Kubernetes%20Interview%20Questions%20You%20Must%20Answer%20With%20Commands..pdf"><img src="assets/pdf-covers/dec16-1649-5.jpg" alt="40 Kubernetes Interview Questions You Must Answer With Commands." title="40 Kubernetes Interview Questions You Must Answer With Commands." width="100%" /></a></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%"><a href="05.%20Docker%20%26%20Containers/Docker%20in%20Production%2018%20Decisions.pdf"><img src="assets/pdf-covers/dec16-1649-6.jpg" alt="Docker in Production 18 Decisions" title="Docker in Production 18 Decisions" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="01.%20Programming%20%26%20Development/GitHub%20Actions%20for%20Absolute%20Beginners.pdf"><img src="assets/pdf-covers/dec16-1649-7.jpg" alt="GitHub Actions for Absolute Beginners" title="GitHub Actions for Absolute Beginners" width="100%" /></a></td>
+<td align="center" valign="top" width="33%"><a href="29.%20Engineering%20Portfolio%20%26%20Home%20Labs/Build%20%26%20Secure%20an%20AI%20App%20on%20AWS%20Bedrock.pdf"><img src="assets/pdf-covers/dec16-1649-8.jpg" alt="Build &amp; Secure an AI App on AWS Bedrock" title="Build &amp; Secure an AI App on AWS Bedrock" width="100%" /></a></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="33%"><a href="01.%20Programming%20%26%20Development/Python%20Automation%20for%20Absolute%20Beginners.pdf"><img src="assets/pdf-covers/dec06-1461-0.jpg" alt="Python Automation for Absolute Beginners" title="Python Automation for Absolute Beginners" width="100%" /></a></td>
 <td align="center" valign="top" width="33%"><a href="03.%20Shell%20Scripting/Bash%20Scripting%20From%20Zero%20to%20Automation.pdf"><img src="assets/pdf-covers/dec06-1461-1.jpg" alt="Bash Scripting: From Zero to Automation" title="Bash Scripting: From Zero to Automation" width="100%" /></a></td>
 <td align="center" valign="top" width="33%"><a href="23.%20System%20Architecture%20%26%20Design/20%20Infrastructure%20Diagrams%20Every%20DevOps%20Engineer%20Should%20Understand.pdf"><img src="assets/pdf-covers/dec06-1461-2.jpg" alt="20 Infrastructure Diagrams Every DevOps Engineer Should Understand" title="20 Infrastructure Diagrams Every DevOps Engineer Should Understand" width="100%" /></a></td>

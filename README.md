@@ -1,6 +1,6 @@
-**[Official VERIQTA website — veriqta.com](https://veriqta.com/)**
 
-**[Buy books — www.veriqtapress.com](https://www.veriqtapress.com/)**
+
+# [Buy Books — www.veriqtapress.com](https://www.veriqtapress.com/)
 
 <table width="100%">
 <tr>
